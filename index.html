@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BE MAGICAL - Deine neue Duftsignatur</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#1a1a1a',      // Dunkles Anthrazit/Schwarz
+                            card: '#242424',      // Etwas helleres Anthrazit für Karten
+                            ruby: '#8B0021',      // Tiefes Rubinrot / Burgunder
+                            rubyhover: '#6A0018',
+                            gold: '#D4AF37',      // Warmes Gold/Honiggelb
+                            cream: '#FDFBF7'      // Cremeweiß
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Hero-Hintergrundbild-Platzhalter (Gradient als Fallback) */
+        .bg-hero {
+            background: linear-gradient(to bottom, rgba(26, 26, 26, 0.6), rgba(26, 26, 26, 1)), 
+                        url('https://images.unsplash.com/photo-1615486171434-297eb0b1062b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-brand-cream font-sans antialiased selection:bg-brand-ruby selection:text-white">
+
+    <nav class="fixed w-full top-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-serif font-bold text-2xl tracking-widest text-brand-gold">
+                <a href="#hero">BE MAGICAL</a>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-brand-gold transition-colors duration-300">ÜBER UNS</a>
+                <a href="#journey" class="hover:text-brand-gold transition-colors duration-300">DUFT-REISE</a>
+                <a href="#proof" class="hover:text-brand-gold transition-colors duration-300">EXPERTISE</a>
+            </div>
+            <a href="#cta" class="hidden md:inline-block bg-brand-ruby hover:bg-brand-rubyhover text-white px-6 py-2 rounded-full font-semibold transition-all duration-300 shadow-lg hover:shadow-brand-ruby/50 transform hover:-translate-y-0.5">
+                Bestellen
+            </a>
+        </div>
+    </nav>
+
+    <header id="hero" class="bg-hero min-h-screen flex items-center justify-center pt-20 px-6 text-center">
+        <div class="max-w-3xl animate-fade-in-up">
+            <p class="text-brand-gold font-medium tracking-[0.2em] uppercase mb-4">Entdecke die Magie der Versuchung</p>
+            <h1 class="font-serif text-5xl md:text-7xl font-bold mb-6 leading-tight">BE MAGICAL:<br>Deine neue,<br>intensive Duftsignatur.</h1>
+            <p class="text-lg md:text-xl text-brand-cream/80 font-light mb-10 max-w-2xl mx-auto leading-relaxed">
+                Tauche ein in eine Welt voller Sinnlichkeit. Eine moderne Interpretation orientalischer Eleganz, die vertraute Wärme mit aufregender Opulenz vereint. Ein Duft, der die Sinne betört und Herzen erobert.
+            </p>
+            <a href="#cta" class="inline-block bg-brand-ruby hover:bg-brand-rubyhover text-white text-lg px-10 py-4 rounded-full font-semibold transition-all duration-300 shadow-xl hover:shadow-brand-ruby/50 transform hover:-translate-y-1">
+                Jetzt Duftprobe anfordern
+            </a>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 px-6 bg-brand-dark">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2">
+                <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl shadow-brand-ruby/20 border border-white/5 relative group">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxuriöser Parfum Flakon" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 to-transparent"></div>
+                </div>
+            </div>
+            <div class="md:w-1/2">
+                <span class="text-brand-ruby font-bold tracking-widest text-sm uppercase mb-2 block">LR Mood Infusion</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6 text-brand-gold">Entfessele die Königin der Verführung.</h2>
+                <p class="text-brand-cream/80 text-lg font-light leading-relaxed mb-6">
+                    Wir glauben, dass ein Duft mehr ist als ein Accessoire – er ist ein unsichtbares Kleidungsstück, das deine Stimmung formt und deine Präsenz unvergesslich macht. BE MAGICAL wurde kreiert, um genau diese Magie erlebbar zu machen.
+                </p>
+                <p class="text-brand-cream/80 text-lg font-light leading-relaxed">
+                    Wenn du die tiefe Wärme, die pudrige Sinnlichkeit und die orientalische Intensität großer Klassiker liebst, wirst du BE MAGICAL verfallen. Er schließt mit seinem modernen Twist genau die Lücke, auf die Liebhaberinnen orientalischer Düfte gewartet haben.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="journey" class="py-24 px-6 bg-[#1f1f1f]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-brand-gold mb-4">Die Duft-Reise</h2>
+                <p class="text-brand-cream/70 text-lg max-w-2xl mx-auto">Erlebe die verschiedenen Facetten einer modernen orientalischen Komposition.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-brand-card p-8 rounded-3xl border border-white/5 shadow-lg hover:shadow-brand-ruby/20 hover:-translate-y-2 transition-all duration-300">
+                    <div class="text-brand-ruby text-4xl mb-6">✨</div>
+                    <h3 class="font-serif text-2xl font-bold mb-3">Vertraute Eleganz</h3>
+                    <p class="text-brand-cream/70 font-light">Die Duft-DNA der Klassiker: Vereint die besten Facetten von Harem (Schokolade/Patchouli), Pure Tenderness (Maiglöckchen) und Femme Noblesse (Honig).</p>
+                </div>
+                <div class="bg-brand-card p-8 rounded-3xl border border-white/5 shadow-lg hover:shadow-brand-ruby/20 hover:-translate-y-2 transition-all duration-300">
+                    <div class="text-brand-gold text-4xl mb-6">🍋</div>
+                    <h3 class="font-serif text-2xl font-bold mb-3">Kopfnote</h3>
+                    <p class="text-brand-cream/70 font-light">Ein belebender Start mit spritziger Bergamotte und Mandarine, begleitet von einem verlockenden, sanften Hauch Schokolade.</p>
+                </div>
+                <div class="bg-brand-card p-8 rounded-3xl border border-white/5 shadow-lg hover:shadow-brand-ruby/20 hover:-translate-y-2 transition-all duration-300">
+                    <div class="text-brand-ruby text-4xl mb-6">🌸</div>
+                    <h3 class="font-serif text-2xl font-bold mb-3">Herznote</h3>
+                    <p class="text-brand-cream/70 font-light">Strahlende Weiblichkeit: Exotische Passionsfrucht trifft auf das zarte Aroma von Maiglöckchen und die schmeichelnde Süße von Honig.</p>
+                </div>
+                <div class="bg-brand-card p-8 rounded-3xl border border-white/5 shadow-lg hover:shadow-brand-ruby/20 hover:-translate-y-2 transition-all duration-300 lg:col-span-2 lg:w-2/3 lg:mx-auto">
+                    <div class="text-brand-gold text-4xl mb-6">🪵</div>
+                    <h3 class="font-serif text-2xl font-bold mb-3">Basisnote</h3>
+                    <p class="text-brand-cream/70 font-light">Die orientalische Tiefe mit magischer Anziehungskraft. Erdiges Patchouli, elegantes Zedernholz und die verblüffend moderne, warme Süße von Zuckerwatte runden das Erlebnis ab.</p>
+                </div>
+                <div class="bg-brand-card p-8 rounded-3xl border border-white/5 shadow-lg hover:shadow-brand-ruby/20 hover:-translate-y-2 transition-all duration-300 lg:col-span-1">
+                    <div class="text-brand-ruby text-4xl mb-6">♓</div>
+                    <h3 class="font-serif text-2xl font-bold mb-3">Sternzeichen-Match</h3>
+                    <p class="text-brand-cream/70 font-light">Astrologisch inspiriert: Besonders harmonisch für Fische (Romantik), Waage (Ästhetik) und Krebs (Wärme & Geborgenheit).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proof" class="py-20 px-6 bg-brand-dark border-t border-b border-white/5">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div class="p-6">
+                <div class="w-16 h-16 mx-auto bg-brand-ruby/20 text-brand-ruby rounded-full flex items-center justify-center text-2xl mb-6">💯</div>
+                <h4 class="font-serif text-xl font-bold mb-3">Identische Signatur</h4>
+                <p class="text-brand-cream/70 font-light text-sm">Der Start mit Bergamotte und Schokolade ist nahezu deckungsgleich mit der Magie des Kult-Duftes Harem.</p>
+            </div>
+            <div class="p-6">
+                <div class="w-16 h-16 mx-auto bg-brand-gold/20 text-brand-gold rounded-full flex items-center justify-center text-2xl mb-6">⏳</div>
+                <h4 class="font-serif text-xl font-bold mb-3">Langanhaltend</h4>
+                <p class="text-brand-cream/70 font-light text-sm">Als Eau de Parfum konzipiert für eine deutliche Präsenz und maximale, langanhaltende Haltbarkeit auf der Haut.</p>
+            </div>
+            <div class="p-6">
+                <div class="w-16 h-16 mx-auto bg-brand-ruby/20 text-brand-ruby rounded-full flex items-center justify-center text-2xl mb-6">🎵</div>
+                <h4 class="font-serif text-xl font-bold mb-3">Musikalisch Inspiriert</h4>
+                <p class="text-brand-cream/70 font-light text-sm">Ein eigens komponiertes Musikstück übersetzt die Duftphasen von BE MAGICAL in reine Emotionen.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="py-32 px-6 relative overflow-hidden flex justify-center text-center">
+        <div class="absolute inset-0 bg-brand-ruby/10 blur-[100px] rounded-full w-1/2 h-1/2 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 -z-10"></div>
+        
+        <div class="max-w-2xl">
+            <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6 text-brand-cream">Lust, die Magie selbst zu erleben?</h2>
+            <p class="text-xl text-brand-gold font-light mb-10">Entdecke, wie BE MAGICAL deinen Moment unvergesslich machen kann.</p>
+            <a href="#" class="inline-block bg-brand-ruby hover:bg-brand-rubyhover text-white text-xl px-12 py-5 rounded-full font-bold transition-all duration-300 shadow-[0_0_30px_rgba(139,0,33,0.4)] hover:shadow-[0_0_40px_rgba(139,0,33,0.6)] transform hover:-translate-y-1">
+                Jetzt im offiziellen Shop bestellen
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-[#111] py-8 border-t border-white/5 text-center px-6">
+        <p class="text-brand-cream/40 text-sm font-light">&copy; 2024 BE MAGICAL Concept. Erstellt für eine strategische Duft-Präsentation.</p>
+    </footer>
+
+</body>
+</html>
